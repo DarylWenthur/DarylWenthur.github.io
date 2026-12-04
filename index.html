@@ -2,8 +2,9 @@
 <html lang="en">
 <head>
   <meta charset="UTF-8" />
-  <title>Daryl Wenthur | Information Technology & Cybersecurity Student</title>
+  <title>Daryl Wenthur | System Administrator</title>
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="description" content="Daryl Wenthur - System Administrator, U.S. Navy veteran, and IT student. Windows Server, Active Directory, Proxmox, backup and disaster recovery." />
 
   <style>
     body {
@@ -62,6 +63,9 @@
       white-space: nowrap;
     }
 
+    .skillgroup { margin-top: 14px; }
+    .skillgroup h3 { margin: 0; font-size: 1rem; color: #57606a; }
+
     footer {
       margin-top: 36px;
       padding-top: 18px;
@@ -72,7 +76,8 @@
 
     @media (prefers-color-scheme: dark) {
       body { background: #0d1117; color: #e6edf3; }
-      .tagline, .meta, footer { color: #8b949e; }
+      .tagline, .meta, footer, .skillgroup h3 { color: #8b949e; }
+      .meta strong { color: #e6edf3; }
       h2 { border-bottom-color: #30363d; }
       .card {
         background: #0d1117;
@@ -88,12 +93,11 @@
 <body>
   <header>
     <h1>Daryl Wenthur</h1>
-    <p class="tagline">Information Technology & Cybersecurity Student | Aspiring Security Professional</p>
+    <p class="tagline">System Administrator | U.S. Navy Veteran | IT Student</p>
 
     <nav>
       <a href="https://github.com/DarylWenthur" target="_blank" rel="noopener">GitHub</a>
-      <!-- Replace YOUR-LINK with your actual LinkedIn slug -->
-      <a href="https://linkedin.com/in/YOUR-LINK" target="_blank" rel="noopener">LinkedIn</a>
+      <a href="https://linkedin.com/in/daryl-wenthur-a38917a4" target="_blank" rel="noopener">LinkedIn</a>
       <!-- Optional: add resume.pdf to the repo root and uncomment the line below -->
       <!-- <a href="resume.pdf">Resume (PDF)</a> -->
     </nav>
@@ -102,147 +106,185 @@
   <section>
     <h2>About</h2>
     <p>
-      I’m a college student studying Information Technology with a concentration in Cybersecurity.
-      I have a strong foundation in programming with C++, Java, and Python, and I actively develop
-      my security skills through hands-on labs including Hack The Box and a personal home lab.
-      I built my own PC and run virtualized environments with Kali Linux to practice ethical
-      penetration testing against intentionally vulnerable systems, gaining practical experience
-      with common attack techniques and defensive awareness.
+      I'm a U.S. Navy veteran returning to IT and completing an Information Technology degree at
+      Everett Community College. In the Navy I served as a system administrator on classified and
+      unclassified networks. Today I run an enterprise-style home lab with Active Directory,
+      Windows Server 2022, Proxmox virtualization, and automated backups, and I provide IT support
+      for a therapy clinic and several local businesses.
     </p>
-    
-<section>
-  <h2>Professional Background</h2>
-  <p>
-    Prior to returning to school, I served as a senior Electronics Technician in the U.S. Navy,
-    where I held multiple leadership and technical roles in IT and systems administration.
-    I served as a system administrator supporting over 400 users aboard a deployed naval vessel,
-    and later worked on the strike group staff developing and manage communication plans for
-    an entire carrier strike group consisting of two aircraft carriers and up to ten supporting ships.
-  </p>
-  <p>
-    These roles strengthened my experience in large-scale system support, operational security,
-    troubleshooting under pressure, and coordinating mission-critical IT infrastructure — skills
-    I now build on in my studies of Information Technology and Cybersecurity.
-  </p>
-</section>
-
-    
     <div class="pillrow">
-      <span class="pill">Cybersecurity</span>
-      <span class="pill">IT Support / Troubleshooting</span>
-      <span class="pill">Linux</span>
-      <span class="pill">Networking</span>
-      <span class="pill">Scripting</span>
+      <span class="pill">System Administration</span>
+      <span class="pill">Active Directory</span>
+      <span class="pill">Windows Server</span>
       <span class="pill">Virtualization</span>
+      <span class="pill">Backup &amp; Disaster Recovery</span>
+      <span class="pill">IT Support</span>
+    </div>
+  </section>
+
+  <section>
+    <h2>Professional Background</h2>
+
+    <div class="card">
+      <h3>Lead System Administrator &mdash; U.S. Navy</h3>
+      <p class="meta"><strong>2002&ndash;2005</strong> &middot; Windows 2000 Server, Exchange, classified networks</p>
+      <ul>
+        <li>Ran two physically separate networks, one classified and one unclassified, serving 385 users and six Windows 2000 servers</li>
+        <li>Wrote the network security policy and enforced strict separation between the networks</li>
+        <li>Managed user accounts, Microsoft Exchange email, vulnerability patching, backups, and server maintenance</li>
+      </ul>
+    </div>
+
+    <div class="card">
+      <h3>Help Desk Technician &mdash; U.S. Navy</h3>
+      <p class="meta"><strong>1998&ndash;2002</strong> &middot; Windows NT / XP</p>
+      <ul>
+        <li>Supported users on classified and unclassified networks with workstation, account, and connectivity issues</li>
+        <li>Rewired both networks for expansion, running all cable under strict security policies</li>
+        <li>Helped with a full workstation refresh, replacing all Windows NT machines with Windows XP</li>
+      </ul>
+    </div>
+
+    <div class="card">
+      <h3>Leadership Roles &mdash; U.S. Navy</h3>
+      <p class="meta"><strong>2005&ndash;2016</strong></p>
+      <ul>
+        <li>Served as Electronics Maintenance Officer, Recruit Division Commander, and Equal Opportunity Officer</li>
+        <li>Served on a carrier strike group staff, developing and managing communication plans for two aircraft carriers and up to ten supporting ships</li>
+      </ul>
+    </div>
+
+    <div class="card">
+      <h3>Therapy Coordinator &amp; IT Support &mdash; Pulse For Health</h3>
+      <p class="meta"><strong>2024&ndash;Present</strong></p>
+      <ul>
+        <li>Provide IT support for the clinic and several local businesses, setting up and troubleshooting workstations, printers, and networks</li>
+      </ul>
     </div>
   </section>
 
   <section>
     <h2>Projects</h2>
 
-    <!-- Replace the placeholder repo links with your actual project repos -->
     <div class="card">
-      <h3>Systems Programming Assignments</h3>
-      <p class="meta"><strong>Focus:</strong> OOP, data structures, debugging & program design</p>
+      <h3>Enterprise-Style Home Lab</h3>
+      <p class="meta"><strong>Tools:</strong> Proxmox VE, Windows Server 2022, Active Directory, OPNsense, Docker</p>
       <p>
-        Developed multiple course assignments using C++ and Java, emphasizing clean design,
-        correct logic, and maintainable code. Strengthened understanding of algorithms, problem
-        decomposition, and troubleshooting.
+        A production-style lab running on a Minisforum MS-01 Proxmox host with ZFS mirrored storage,
+        built to practice the same systems used in business networks.
       </p>
       <ul>
-        <li>Object-oriented design patterns (classes, interfaces, encapsulation)</li>
-        <li>Data structures (lists, stacks/queues, maps) and basic algorithmic thinking</li>
-        <li>Testing and debugging to meet assignment requirements</li>
+        <li>Active Directory domain with two domain controllers, integrated DNS, and verified replication</li>
+        <li>OPNsense firewall, Windows 11 workstation, and Linux service VMs</li>
+        <li>Docker services (Nginx Proxy Manager, Pi-hole, Grafana) monitored with Uptime Kuma</li>
+        <li>Secure remote access through Tailscale VPN</li>
+      </ul>
+    </div>
+
+    <div class="card">
+      <h3>Backup &amp; Disaster Recovery</h3>
+      <p class="meta"><strong>Tools:</strong> Proxmox Backup Server, ZFS, Bash</p>
+      <ul>
+        <li>Back up all VMs to Proxmox Backup Server on a dedicated drive, plus offline USB copies</li>
+        <li>Wrote a disaster recovery runbook covering a full host rebuild</li>
+        <li>Wrote a script that backs up the Proxmox host's own configuration</li>
+        <li>Rebuilt host storage as a ZFS RAID1 mirror to remove a single point of failure</li>
+      </ul>
+    </div>
+
+    <div class="card">
+      <h3>College IT Internship &mdash; Proxmox &amp; FOG Imaging</h3>
+      <p class="meta"><strong>Everett Community College</strong> &middot; Summer 2026</p>
+      <ul>
+        <li>Built a new Proxmox VE cluster for the college IT program</li>
+        <li>Deployed a FOG imaging server, captured three OS images, and deployed them to 20 laptops</li>
+      </ul>
+    </div>
+
+    <div class="card">
+      <h3>Security Lab</h3>
+      <p class="meta"><strong>Tools:</strong> Kali Linux, Hack The Box</p>
+      <ul>
+        <li>Practice attack and defense techniques against intentionally vulnerable VMs in an isolated lab</li>
+        <li>Working through the Hack The Box Junior Cybersecurity Analyst path: SOC workflows, log analysis, and incident response</li>
+      </ul>
+    </div>
+
+    <div class="card">
+      <h3>Programming Coursework</h3>
+      <p class="meta"><strong>Languages:</strong> C++, Java, Python</p>
+      <ul>
+        <li>Object-oriented design, data structures, testing, and debugging</li>
       </ul>
       <!-- Example: <p><a href="https://github.com/DarylWenthur/your-repo">View repo</a></p> -->
-    </div>
-
-    <div class="card">
-      <h3>Linux Administration & Security Labs</h3>
-      <p class="meta"><strong>Tools:</strong> Linux, shell utilities, networking commands</p>
-      <p>
-        Completed labs focused on Linux fundamentals and security best practices, including
-        permissions, process management, and basic log inspection. Built confidence navigating
-        the command line and diagnosing system issues.
-      </p>
-      <ul>
-        <li>User/groups, permissions, and access control concepts</li>
-        <li>Service/process awareness and troubleshooting</li>
-        <li>Intro-level log review and security hygiene</li>
-      </ul>
-    </div>
-  </section>
-
-  <section>
-    <h2>Hands-On Practice</h2>
-
-    <div class="card">
-  <h3>Hack The Box — Junior Cybersecurity Analyst Path</h3>
-  <p class="meta"><strong>Focus:</strong> Blue team fundamentals, SOC workflows, incident response basics</p>
-  <p>
-    Currently completing the Junior Cybersecurity Analyst learning path on Hack The Box,
-    developing foundational defensive security skills in monitoring, alert triage,
-    log analysis, and threat identification within simulated environments.
-  </p>
-  <ul>
-    <li>Understanding SOC roles and security operations workflows</li>
-    <li>Intro to SIEM concepts, alerts, and incident handling</li>
-    <li>Hands-on labs for detection and response scenarios</li>
-  </ul>
-</div>
-
-
-    <div class="card">
-      <h3>Personal Cybersecurity Home Lab</h3>
-      <p class="meta"><strong>Environment:</strong> Custom-built PC, virtualization, Kali Linux</p>
-      <p>
-        Built and maintain a personal cybersecurity home lab to practice ethical penetration testing
-        in a safe, controlled environment. Run Kali Linux alongside intentionally vulnerable VMs to
-        improve methodology, tool familiarity, and defensive understanding.
-      </p>
-      <ul>
-        <li>Virtualization setup and VM networking</li>
-        <li>Safe testing against intentionally vulnerable systems</li>
-        <li>Methodical workflow: recon → exploit → validate impact → document</li>
-      </ul>
     </div>
   </section>
 
   <section>
     <h2>Skills</h2>
-    <div class="pillrow">
-      <span class="pill">Python</span>
-      <span class="pill">C++</span>
-      <span class="pill">Java</span>
-      <span class="pill">Linux</span>
-      <span class="pill">Kali Linux</span>
-      <span class="pill">Networking Fundamentals</span>
-      <span class="pill">VirtualBox / VMware</span>
-      <span class="pill">Git & GitHub</span>
-      <span class="pill">HTML/CSS</span>
-      <span class="pill">Troubleshooting</span>
+
+    <div class="skillgroup">
+      <h3>Systems</h3>
+      <div class="pillrow">
+        <span class="pill">Windows Server</span>
+        <span class="pill">Active Directory &amp; Group Policy</span>
+        <span class="pill">Microsoft Exchange</span>
+        <span class="pill">DNS</span>
+        <span class="pill">Windows 10/11</span>
+        <span class="pill">Microsoft 365</span>
+        <span class="pill">Linux</span>
+      </div>
+    </div>
+
+    <div class="skillgroup">
+      <h3>Infrastructure</h3>
+      <div class="pillrow">
+        <span class="pill">Proxmox VE</span>
+        <span class="pill">Virtualization</span>
+        <span class="pill">Networking</span>
+        <span class="pill">Firewalls</span>
+        <span class="pill">Backup &amp; Disaster Recovery</span>
+        <span class="pill">Imaging (FOG)</span>
+      </div>
+    </div>
+
+    <div class="skillgroup">
+      <h3>Security</h3>
+      <div class="pillrow">
+        <span class="pill">Security Policy</span>
+        <span class="pill">Classified Network Administration</span>
+        <span class="pill">VPN</span>
+      </div>
+    </div>
+
+    <div class="skillgroup">
+      <h3>Tools</h3>
+      <div class="pillrow">
+        <span class="pill">Docker</span>
+        <span class="pill">Git &amp; GitHub</span>
+        <span class="pill">Python</span>
+        <span class="pill">Bash</span>
+      </div>
     </div>
   </section>
-  
-<section>
-  <h2>Certifications</h2>
-  <ul>
-    <li><strong>CompTIA A+</strong> — In Progress</li>
-  </ul>
-</section>
+
+  <section>
+    <h2>Certifications</h2>
+    <ul>
+      <li><strong>CompTIA A+</strong> &mdash; In Progress</li>
+    </ul>
+  </section>
 
   <section>
     <h2>Contact</h2>
     <p>
       GitHub: <a href="https://github.com/DarylWenthur" target="_blank" rel="noopener">github.com/DarylWenthur</a><br />
-      LinkedIn: <a href="https://linkedin.com/in/daryl-wenthur-a38917a4">linkedin.com/in/daryl-wenthur-a38917a4/</a>
-      <!-- Optional: add your email if you want -->
-      <!-- Email: <a href="mailto:you@school.edu">you@school.edu</a> -->
+      LinkedIn: <a href="https://linkedin.com/in/daryl-wenthur-a38917a4" target="_blank" rel="noopener">linkedin.com/in/daryl-wenthur-a38917a4</a>
     </p>
   </section>
 
   <footer>
-    <p>© <span id="year"></span> Daryl Wenthur • Built with GitHub Pages</p>
+    <p>&copy; <span id="year"></span> Daryl Wenthur &bull; Built with GitHub Pages</p>
   </footer>
 
   <script>
@@ -250,4 +292,3 @@
   </script>
 </body>
 </html>
-
